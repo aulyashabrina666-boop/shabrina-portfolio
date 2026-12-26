@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shabrina Aulya Ningrum | Data Science &amp; Business Intelligence Portfolio</title>
+  <meta name="description" content="Personal portfolio of Shabrina Aulya Ningrum, Data Science undergraduate at Telkom University focusing on Data Analytics, Business Intelligence, Power BI, SQL, and Python." />
+  <meta property="og:title" content="Shabrina Aulya Ningrum | Data Analytics &amp; Business Intelligence" />
+  <meta property="og:description" content="Data Science undergraduate at Telkom University focusing on Data Analytics, Power BI, SQL, Python, and data visualization." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Frosted Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Shabrina Home">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">Shabrina</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="CV_Shabrina_Aulya_Ningrum_EN.pdf" target="_blank" rel="noopener" class="nav-cv-btn">Resume PDF</a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark and light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Left Floating Social Rail (Desktop) -->
+  <aside class="social-rail" aria-label="Social links">
+    <span class="rail-line"></span>
+    <a href="https://www.linkedin.com/in/shabrinaaulyaningrum/" target="_blank" rel="noopener" class="rail-icon" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+    </a>
+    <a href="mailto:aulyashabrina666@gmail.com" class="rail-icon" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+    <a href="CV_Shabrina_Aulya_Ningrum_EN.pdf" target="_blank" rel="noopener" class="rail-icon" aria-label="Download CV" title="Download CV (EN)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+    </a>
+    <span class="rail-line"></span>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="networkCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <div class="hero-pill">
+          <span class="status-dot"></span>
+          <span>Data Science Undergraduate | Telkom University (5th Semester)</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Shabrina</span>
+        </h1>
+
+        <p class="hero-role">
+          <span id="typewriter">Data Analyst &amp; Business Intelligence</span><span class="cursor" aria-hidden="true">|</span>
+        </p>
+
+        <p class="hero-subtitle">
+          Turning structured datasets into interactive Power BI dashboards, SQL insights, and clear analytical stories that support data-driven decisions.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#showcase" class="btn btn-primary">
+            <span>Explore My Work</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Let's Collaborate</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="CV_Shabrina_Aulya_Ningrum_EN.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+            <span>CV (EN)</span>
+          </a>
+          <a href="CV_Shabrina_Aulya_Ningrum_ID.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+            <span>CV (ID)</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-chip">
+            <span class="metric-label">CORE BI &amp; ANALYTICS</span>
+            <span class="metric-value">Power BI · SQL · Python</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-label">ACADEMIC FOCUS</span>
+            <span class="metric-value">S1 Data Science (Sem 5)</span>
+          </div>
+          <div class="metric-chip">
+            <span class="metric-label">LOCATION</span>
+            <span class="metric-value">Bandung, West Java</span>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 01 About / Profile -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">01</span>
+          <h2 class="section-title">Profile</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="profile-grid reveal">
+          <div class="profile-visual-card">
+            <div class="monogram-ring">
+              <div class="monogram-inner">
+                <span class="monogram-letters">SAN</span>
+                <span class="monogram-sub">DATA ANALYTICS</span>
+              </div>
+            </div>
+
+            <div class="mini-bi-panel" aria-label="Analytical capability visualization">
+              <div class="mini-bi-head">
+                <span class="mini-bi-title">Analytics Focus Mix</span>
+                <span class="mini-bi-tag">S1 Data Science</span>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Power BI &amp; Dashboards</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 92%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>SQL &amp; Database Systems</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 88%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Python &amp; EDA</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 86%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Data Storytelling &amp; Comms</span><span>Core</span></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 90%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-copy">
+            <h3 class="profile-name">Shabrina Aulya Ningrum</h3>
+            <p class="profile-headline gradient-text">Data Science Undergraduate at Telkom University | Data Analyst &amp; Business Intelligence</p>
+
+            <p class="body-text">
+              I am a 5th-semester Data Science undergraduate at Telkom University focusing on Data Analytics, Business Intelligence, and data-driven decision-making. Through my coursework and independent exploration, I work across the analytical workflow from database querying and exploratory data analysis to interactive dashboard development.
+            </p>
+            <p class="body-text">
+              I enjoy exploring real-world datasets using Power BI, SQL, and Python to uncover patterns, build clear visualizations, and translate technical findings into practical insights. Alongside my technical focus, I stay active in campus initiatives and student committees at Telkom University, which strengthen how I collaborate across teams and communicate analytical ideas clearly to diverse audiences.
+            </p>
+
+            <div class="summary-strip">
+              <div class="strip-item">
+                <span class="micro-label">LOCATION</span>
+                <span class="strip-val">Bandung, Indonesia</span>
+              </div>
+              <div class="strip-item">
+                <span class="micro-label">EDUCATION</span>
+                <span class="strip-val">Telkom University</span>
+              </div>
+              <div class="strip-item">
+                <span class="micro-label">PROGRAM</span>
+                <span class="strip-val">B.Sc. Data Science</span>
+              </div>
+              <div class="strip-item">
+                <span class="micro-label">FOCUS</span>
+                <span class="strip-val">Data Analytics &amp; BI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Expertise & Coursework -->
+    <section class="section section-alt" id="expertise">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Expertise &amp; Coursework</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="expertise-grid reveal">
+          <div class="card">
+            <span class="micro-label">CORE ANALYTICAL STACK</span>
+            <h3 class="card-heading">Data Analytics &amp; BI</h3>
+            <div class="stack-badges">
+              <div class="stack-badge">
+                <span class="badge-dot"></span>
+                <div>
+                  <strong>Microsoft Power BI</strong>
+                  <span>Interactive Dashboards &amp; KPI Reporting</span>
+                </div>
+              </div>
+              <div class="stack-badge">
+                <span class="badge-dot"></span>
+                <div>
+                  <strong>SQL &amp; DBMS</strong>
+                  <span>Relational Querying &amp; Data Modeling</span>
+                </div>
+              </div>
+              <div class="stack-badge">
+                <span class="badge-dot"></span>
+                <div>
+                  <strong>Python</strong>
+                  <span>Exploratory Data Analysis &amp; Scripting</span>
+                </div>
+              </div>
+              <div class="stack-badge">
+                <span class="badge-dot"></span>
+                <div>
+                  <strong>Data Visualization</strong>
+                  <span>Visual Design &amp; Data Storytelling</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="micro-label">DATA SCIENCE FOUNDATIONS</span>
+            <h3 class="card-heading">Modeling &amp; Data Systems</h3>
+            <div class="pill-group">
+              <span class="pill">Exploratory Data Analysis (EDA)</span>
+              <span class="pill">Business Intelligence (BI)</span>
+              <span class="pill">Statistics &amp; Probability</span>
+              <span class="pill">Machine Learning</span>
+              <span class="pill">Time Series Analysis</span>
+              <span class="pill">Database Management Systems</span>
+              <span class="pill">Data Warehousing</span>
+              <span class="pill">Big Data Infrastructure</span>
+            </div>
+
+            <div class="divider-sm"></div>
+            <span class="micro-label">COLLABORATION &amp; LANGUAGES</span>
+            <div class="pill-group">
+              <span class="pill pill-neutral">Analytical Problem Solving</span>
+              <span class="pill pill-neutral">Leadership</span>
+              <span class="pill pill-neutral">Public Speaking</span>
+              <span class="pill pill-neutral">Project Management</span>
+              <span class="pill pill-neutral">Indonesian (Native)</span>
+              <span class="pill pill-neutral">English</span>
+              <span class="pill pill-neutral">German</span>
+              <span class="pill pill-neutral">Japanese</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="coursework-box reveal">
+          <div class="coursework-top">
+            <div>
+              <span class="micro-label">TELKOM UNIVERSITY | SEMESTER 1 TO 5</span>
+              <h3 class="card-heading">Relevant Academic Coursework</h3>
+            </div>
+            <span class="coursework-badge">School of Computing (FIF)</span>
+          </div>
+          <div class="coursework-grid">
+            <div class="course-item"><span>Sem 1 - 2</span><strong>Statistics &amp; Probability</strong></div>
+            <div class="course-item"><span>Sem 2 - 3</span><strong>Database Design &amp; DBMS</strong></div>
+            <div class="course-item"><span>Sem 3</span><strong>Data Science Platforms &amp; AI</strong></div>
+            <div class="course-item"><span>Sem 4</span><strong>Data Analysis (Analisa Data)</strong></div>
+            <div class="course-item"><span>Sem 4</span><strong>Data Visualization Methods</strong></div>
+            <div class="course-item"><span>Sem 4</span><strong>Machine Learning</strong></div>
+            <div class="course-item"><span>Sem 5</span><strong>Time Series Analysis</strong></div>
+            <div class="course-item"><span>Sem 5</span><strong>Big Data Infrastructure</strong></div>
+            <div class="course-item"><span>Sem 5</span><strong>Data Security &amp; Project Mgmt</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Showcase / Highlights -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Featured Focus &amp; Highlights</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="showcase-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter highlights">
+            <button class="filter-tab active" data-filter="all" type="button" role="tab" aria-selected="true">All</button>
+            <button class="filter-tab" data-filter="analytics" type="button" role="tab" aria-selected="false">Data &amp; BI</button>
+            <button class="filter-tab" data-filter="leadership" type="button" role="tab" aria-selected="false">Tech &amp; Leadership</button>
+            <button class="filter-tab" data-filter="media" type="button" role="tab" aria-selected="false">Media &amp; Speaking</button>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" id="projectSearch" placeholder="Search focus, tool, or initiative..." aria-label="Search highlights" />
+          </div>
+        </div>
+
+        <div class="projects-grid reveal" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 04 Experience & Credentials -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Experience &amp; Credentials</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="exp-layout reveal">
+          <div class="timeline-col">
+            <span class="micro-label">ORGANIZATIONAL &amp; CAMPUS EXPERIENCE</span>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Head of Event Division | TECHSIGHT 2026</h3>
+                      <p class="org-name">Telkom University · Bandung</p>
+                    </div>
+                    <span class="date-tag">Jun 2026</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Led the Event Division in conceptualizing, planning, and executing the TECHSIGHT 2026 Talk Show themed "VibeCoding: Utilizing AI for Safe, Effective, and Fundamentals-Based Programming."</li>
+                    <li>Designed the program structure and operational rundown while coordinating across committee divisions for seamless execution.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Leadership</span>
+                    <span class="pill">Project Management</span>
+                    <span class="pill">Event Planning</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Master of Ceremonies (MC) | Games Panda</h3>
+                      <p class="org-name">Telkom University (School of Computing) · Bandung</p>
+                    </div>
+                    <span class="date-tag">Nov 2025</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Hosted the Games Panda graduation awarding ceremony celebrating graduating students of the School of Computing (Fakultas Informatika).</li>
+                    <li>Built strong audience engagement, guided program transitions smoothly, and maintained a communicative atmosphere.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Public Speaking</span>
+                    <span class="pill">Communication</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Liaison Officer | FEEDS (First Meet Data Science)</h3>
+                      <p class="org-name">Telkom University · Bandung</p>
+                    </div>
+                    <span class="date-tag">Nov 2025</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Served as the primary communication link between organizing committee teams and participants throughout FEEDS.</li>
+                    <li>Managed on-site field coordination, participant support, and real-time information flow.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Coordination</span>
+                    <span class="pill">Teamwork</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Public Relations Staff (Humas) | RISE</h3>
+                      <p class="org-name">Telkom University (Data Science Orientation) · Bandung</p>
+                    </div>
+                    <span class="date-tag">Oct 2025</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Managed external public communications and official event information distribution for RISE (Kaderisasi Data Science).</li>
+                    <li>Coordinated external stakeholder outreach while ensuring clear and consistent messaging.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Public Relations</span>
+                    <span class="pill">Stakeholder Comms</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Faculty Representative &amp; Video Profile Talent</h3>
+                      <p class="org-name">PKKMB 2025 &amp; School of Computing, Telkom University</p>
+                    </div>
+                    <span class="date-tag">Sep 2025</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Represented the School of Computing as Main Character in the Opening Ceremony and official opening video of PKKMB Telkom University 2025.</li>
+                    <li>Featured as on-camera talent for the official School of Computing Telkom University 2025 Profile Video.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Representation</span>
+                    <span class="pill">Media Talent</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <div class="timeline-head">
+                    <div>
+                      <h3>Head of Publication Division | Broadcasting</h3>
+                      <p class="org-name">SMAN 3 Purwakarta · Purwakarta</p>
+                    </div>
+                    <span class="date-tag">May 2022 - Sep 2023</span>
+                  </div>
+                  <ul class="clean-list">
+                    <li>Initiated, produced, and launched "STALKING (Smanti Talking)," an official school podcast series published on Spotify.</li>
+                    <li>Directed publication strategy and multi-platform content creation across TikTok, Instagram, YouTube, and Spotify.</li>
+                  </ul>
+                  <div class="pill-group compact">
+                    <span class="pill">Podcast Production</span>
+                    <span class="pill">Content Strategy</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="credentials-col">
+            <div class="card">
+              <span class="micro-label">EDUCATION</span>
+              <div class="edu-block">
+                <div class="edu-head">
+                  <h4>Telkom University</h4>
+                  <span class="date-tag">Sep 2024 - Present</span>
+                </div>
+                <p class="edu-degree">Bachelor of Science (S1) in Data Science</p>
+                <p class="edu-note">School of Computing (Fakultas Informatika) · Bandung, West Java</p>
+              </div>
+              <div class="divider-sm"></div>
+              <div class="edu-block">
+                <div class="edu-head">
+                  <h4>SMAN 3 Purwakarta</h4>
+                  <span class="date-tag">Jul 2021 - May 2024</span>
+                </div>
+                <p class="edu-degree">High School Diploma, Natural Sciences (IPA)</p>
+                <p class="edu-note">Head of Publication Division, Broadcasting SMAN 3 Purwakarta</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <span class="micro-label">HONORS &amp; AWARDS</span>
+              <div class="award-item">
+                <div class="award-badge">3rd</div>
+                <div>
+                  <h4>3rd Place | Festival Olimpiade University.ID</h4>
+                  <p class="award-meta">Chemistry Olympiad · National Level · Sep 2023</p>
+                  <p class="award-desc">Advanced to the national final round and earned 3rd Place in Chemistry hosted by University.ID.</p>
+                </div>
+              </div>
+              <div class="divider-sm"></div>
+              <div class="award-item">
+                <div class="award-badge award-silver">Ag</div>
+                <div>
+                  <h4>Silver Medal | Insight Yudistira Cup 2023</h4>
+                  <p class="award-meta">Mathematics Olympiad · National Level · Feb 2023</p>
+                  <p class="award-desc">Awarded the Silver Medal in the national-level high school Mathematics Olympiad.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card cv-download-card">
+              <span class="micro-label">ATS RESUME DOWNLOAD</span>
+              <h3 class="card-heading">Get My Latest CV</h3>
+              <p class="body-text compact-text">Available in single-page ATS-optimized PDF format in both English and Bahasa Indonesia.</p>
+              <div class="cv-btn-row">
+                <a href="CV_Shabrina_Aulya_Ningrum_EN.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Download CV (EN)</a>
+                <a href="CV_Shabrina_Aulya_Ningrum_ID.pdf" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Download CV (ID)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <h3 class="contact-heading">Open to Data Analytics, BI &amp; Collaborative Opportunities</h3>
+            <p class="body-text">
+              Whether you want to discuss a Data Analyst project, Power BI dashboard collaboration, internship opportunity, or campus tech initiative, feel free to reach out directly.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-row">
+                <div>
+                  <span class="micro-label">EMAIL</span>
+                  <a href="mailto:aulyashabrina666@gmail.com" class="contact-val">aulyashabrina666@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="aulyashabrina666@gmail.com">Copy</button>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span class="micro-label">LINKEDIN</span>
+                  <a href="https://www.linkedin.com/in/shabrinaaulyaningrum/" target="_blank" rel="noopener" class="contact-val">linkedin.com/in/shabrinaaulyaningrum</a>
+                </div>
+                <a href="https://www.linkedin.com/in/shabrinaaulyaningrum/" target="_blank" rel="noopener" class="copy-btn">Visit</a>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span class="micro-label">LOCATION</span>
+                  <span class="contact-val">Bandung, West Java, Indonesia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="sr-only">
+              <label>Do not fill this out: <input name="bot-field" /></label>
+            </p>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input id="name" name="name" type="text" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about the project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark">S</span>
+          <span class="brand-name">SHABRINA</span>
+        </a>
+        <p class="footer-desc">Data Science undergraduate at Telkom University focusing on Data Analytics, Business Intelligence, Power BI, SQL, and Python.</p>
+      </div>
+      <div>
+        <span class="micro-label">SECTIONS</span>
+        <ul class="footer-links">
+          <li><a href="#about">Profile</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#showcase">Showcase</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="micro-label">CONNECT</span>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/shabrinaaulyaningrum/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:aulyashabrina666@gmail.com">Email</a></li>
+          <li><a href="CV_Shabrina_Aulya_Ningrum_EN.pdf" target="_blank" rel="noopener">Resume (EN)</a></li>
+          <li><a href="CV_Shabrina_Aulya_Ningrum_ID.pdf" target="_blank" rel="noopener">Resume (ID)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Shabrina Aulya Ningrum. Built with clarity and purpose.</p>
+    </div>
+  </footer>
+
+  <!-- Project / Highlight Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <span class="micro-label" id="modalCategory">CATEGORY</span>
+      <h3 class="modal-title gradient-text" id="modalTitle">Title</h3>
+      <div class="modal-rule"></div>
+      <p class="body-text" id="modalDesc"></p>
+      <ul class="clean-list modal-points" id="modalPoints"></ul>
+      <div class="modal-meta-block">
+        <span class="micro-label">TOOLS &amp; CAPABILITIES</span>
+        <div class="pill-group" id="modalTags"></div>
+      </div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top FAB -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
