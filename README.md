@@ -5,7 +5,7 @@ Personal portfolio website for **Shabrina Aulya Ningrum**, Data Science undergra
 ## Features
 - Responsive modern layout with **Light & Dark mode** toggle
 - Interactive hero constellation canvas and typewriter role display
-- Telkom University S1 Data Science Semester 1-5 coursework & analytical stack overview
+- Telkom University S1 Data Science core curriculum & analytical stack overview
 - Searchable and filterable **Featured Focus & Highlights** with detail modal
 - Organizational leadership timeline, honors & awards, and direct EN / ID ATS CV downloads
 - Built-in **Netlify Forms** contact form (zero backend required)

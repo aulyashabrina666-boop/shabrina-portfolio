@@ -124,26 +124,31 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
+  color: var(--text);
 }
 
-.brand-mark {
+.brand-sig {
   width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: var(--gradient);
-  color: #ffffff;
-  display: grid;
-  place-items: center;
-  font-size: 1.05rem;
-  font-weight: 800;
-  box-shadow: 0 6px 16px -4px rgba(99, 102, 241, 0.45);
+  height: 32px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.brand:hover .brand-sig {
+  transform: rotate(-4deg) scale(1.05);
 }
 
 .brand-name {
-  font-size: 1.05rem;
+  font-size: 1.08rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.brand-dot {
+  color: var(--accent-1);
 }
 
 .nav-links {
@@ -570,101 +575,62 @@ a {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 24px;
+  padding: 16px;
   box-shadow: var(--shadow-md);
 }
 
-.monogram-ring {
-  width: 142px;
-  height: 142px;
-  margin: 0 auto 22px;
-  padding: 4px;
-  border-radius: 50%;
-  background: var(--gradient);
+.portrait-frame {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
 }
 
-.monogram-inner {
+.portrait-img {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
-  background: var(--surface);
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.portrait-frame:hover .portrait-img {
+  transform: scale(1.025);
+}
+
+.portrait-meta {
+  display: grid;
+  gap: 10px;
+  padding: 4px 4px 2px;
+}
+
+.portrait-meta-row {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.monogram-letters {
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  background: var(--gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.monogram-sub {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-  color: var(--text-subtle);
-  margin-top: 2px;
-}
-
-.mini-bi-panel {
-  border-top: 1px solid var(--border);
-  padding-top: 16px;
-}
-
-.mini-bi-head {
-  display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
-  margin-bottom: 12px;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
 }
 
-.mini-bi-title {
-  font-size: 0.82rem;
-  font-weight: 700;
+.portrait-meta-row:first-child {
+  padding-top: 0;
+  border-top: none;
 }
 
-.mini-bi-tag {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.68rem;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: var(--pill-bg);
-  color: var(--pill-text);
-}
-
-.bar-row {
-  margin-bottom: 10px;
-}
-
-.bar-row:last-child {
+.portrait-meta-row .micro-label {
   margin-bottom: 0;
 }
 
-.bar-meta {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-  margin-bottom: 4px;
-}
-
-.bar-track {
-  height: 6px;
-  border-radius: 999px;
-  background: var(--bg-alt);
-  overflow: hidden;
-}
-
-.bar-fill {
-  height: 100%;
-  border-radius: 999px;
-  background: var(--gradient);
+.portrait-meta-row strong {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  text-align: right;
 }
 
 .profile-name {

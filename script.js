@@ -25,7 +25,7 @@ const SHOWCASE_ITEMS = [
     id: "sql-python-eda",
     category: "analytics",
     categoryLabel: "DATA SCIENCE WORKFLOW",
-    date: "Telkom University | Sem 1 - 5",
+    date: "Telkom University",
     title: "Exploratory Data Analysis, SQL & Statistical Modeling",
     summary:
       "Applying Python, SQL, DBMS, statistics, machine learning, and time series analysis across structured analytical workflows.",
@@ -34,7 +34,7 @@ const SHOWCASE_ITEMS = [
     points: [
       "Query, clean, and join relational datasets using SQL and Database Management Systems (DBMS).",
       "Perform Exploratory Data Analysis (EDA) and statistical profiling in Python to uncover anomalies and trends.",
-      "Explore predictive modeling, Time Series Analysis, and Big Data infrastructure concepts from Semester 1 to 5 coursework."
+      "Explore predictive modeling, Time Series Analysis, and Big Data infrastructure concepts across core coursework."
     ],
     tags: ["Python", "SQL", "Exploratory Data Analysis", "Statistics", "Machine Learning", "Time Series Analysis"],
     linkLabel: "View Resume (EN)",
