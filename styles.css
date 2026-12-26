@@ -1450,6 +1450,12 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .profile-visual-card {
+    max-width: 360px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
   .summary-strip {
     grid-template-columns: repeat(2, 1fr);
   }

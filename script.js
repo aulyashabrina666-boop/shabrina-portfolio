@@ -3,40 +3,40 @@
 // =============================================================================
 const SHOWCASE_ITEMS = [
   {
-    id: "powerbi-analytics",
+    id: "analytics-decision-systems",
     category: "analytics",
-    categoryLabel: "DATA ANALYTICS & BI",
-    date: "Ongoing Exploration",
-    title: "Business Intelligence & Interactive Dashboards (Power BI)",
+    categoryLabel: "DECISION INTELLIGENCE & DATA SYSTEMS",
+    date: "SQL | Power BI | Big Data",
+    title: "End-to-End Analytics, Relational DBMS & BI Architecture",
     summary:
-      "Designing interactive KPI dashboards and visual reports in Power BI to turn raw multi-table datasets into clear, decision-ready business views.",
+      "Designing structured relational queries, KPI frameworks, and diagnostic Power BI reporting systems backed by Data Warehousing and Big Data foundations.",
     description:
-      "Focused exploration in Business Intelligence using Microsoft Power BI to structure relational data models, design executive-friendly KPI layouts, and present patterns through clear visual hierarchy and data storytelling.",
+      "Approaching Business Intelligence beyond surface-level charts by pairing relational schema design, complex SQL querying, and Data Warehousing concepts with structured KPI frameworks and visual storytelling in Power BI.",
     points: [
-      "Model multi-table datasets and define clear analytical KPIs for structured reporting.",
-      "Build interactive slicers, drill-down views, and clean chart layouts tailored to stakeholder questions.",
-      "Translate exploratory findings into concise visual narratives for technical and non-technical audiences."
+      "Structure relational data models and multi-table SQL queries to ensure consistent metric definitions across reporting layers.",
+      "Design diagnostic KPI architectures and interactive views in Power BI tailored to business questions and anomaly investigation.",
+      "Apply Big Data infrastructure and Data Security principles when working across high-volume or multi-source analytical datasets."
     ],
-    tags: ["Power BI", "Data Visualization", "Business Intelligence", "Data Storytelling", "KPI Design"],
+    tags: ["SQL", "Relational DBMS", "Power BI", "Data Warehousing", "Big Data", "KPI Architecture"],
     linkLabel: "Connect on LinkedIn",
     linkUrl: "https://www.linkedin.com/in/shabrinaaulyaningrum/"
   },
   {
-    id: "sql-python-eda",
+    id: "statistical-predictive-modeling",
     category: "analytics",
-    categoryLabel: "DATA SCIENCE WORKFLOW",
-    date: "Telkom University",
-    title: "Exploratory Data Analysis, SQL & Statistical Modeling",
+    categoryLabel: "STATISTICAL & PREDICTIVE MODELING",
+    date: "Python | ML | Time Series",
+    title: "Statistical Inference, Time-Series Forecasting & Data Apps",
     summary:
-      "Applying Python, SQL, DBMS, statistics, machine learning, and time series analysis across structured analytical workflows.",
+      "Applying hypothesis testing, statistical modeling, Machine Learning, Time Series Analysis, and optimization in Python to build end-to-end analytical solutions.",
     description:
-      "Academic and exploratory work spanning the Data Science lifecycle at Telkom University, covering database design, relational SQL querying, statistical inference, exploratory data analysis (EDA), machine learning, and time series forecasting.",
+      "Grounded in Telkom University's Data Science core curriculum, combining quantitative modeling and software foundations to move from raw exploratory diagnostics to validated predictive models and usable data applications.",
     points: [
-      "Query, clean, and join relational datasets using SQL and Database Management Systems (DBMS).",
-      "Perform Exploratory Data Analysis (EDA) and statistical profiling in Python to uncover anomalies and trends.",
-      "Explore predictive modeling, Time Series Analysis, and Big Data infrastructure concepts across core coursework."
+      "Conduct data cleaning, exploratory profiling, statistical inference, and hypothesis testing in Python.",
+      "Build supervised/unsupervised Machine Learning workflows, Time Series forecasting models, and mathematical optimization analyses.",
+      "Integrate analytical workflows into structured Data Science applications designed for clear stakeholder interpretation."
     ],
-    tags: ["Python", "SQL", "Exploratory Data Analysis", "Statistics", "Machine Learning", "Time Series Analysis"],
+    tags: ["Python", "Statistical Inference", "Machine Learning", "Time Series Analysis", "Optimization", "Data Apps"],
     linkLabel: "View Resume (EN)",
     linkUrl: "CV_Shabrina_Aulya_Ningrum_EN.pdf"
   },
@@ -123,10 +123,10 @@ navLinks.querySelectorAll("a").forEach((link) => {
 // Typewriter Effect in Hero
 // =============================================================================
 const roles = [
-  "Data Analyst & Business Intelligence",
-  "Power BI & Interactive Dashboards",
-  "SQL, Python & Exploratory Data Analysis",
-  "Data Science Undergraduate | Telkom Univ"
+  "Data Analytics & Decision Intelligence",
+  "Statistical Modeling, Time Series & ML",
+  "SQL, Python & Power BI Systems",
+  "Data Science & Analytical Applications"
 ];
 
 const typewriterEl = document.getElementById("typewriter");
